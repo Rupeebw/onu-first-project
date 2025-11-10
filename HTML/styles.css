@@ -1,0 +1,207 @@
+/* Main styles for My First Page */
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #0d1b59 0%, #431e68 100%);
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    padding: 2rem;
+    background: rgb(225, 158, 158);
+    border-radius: 70px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    overflow: auto;
+    max-height: 90vh;
+}
+
+h1 {
+    color: #333;
+    font-size: 3rem;
+    margin: 0 0 1rem 0;
+}
+
+h2 {
+    color: #444;
+    font-size: 2rem;
+    margin: 2rem 0 1rem 0;
+    border-bottom: 2px solid #666;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    color: #555;
+    font-size: 1.5rem;
+    margin: 1.5rem 0 1rem 0;
+}
+
+p {
+    color: #666;
+    font-size: 1.2rem;
+    margin: 1rem 0;
+    line-height: 1.6;
+}
+
+/* Section and Article styling */
+section {
+    margin: 2rem 0;
+    text-align: left;
+}
+
+article {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+}
+
+/* List styling */
+ul {
+    text-align: left;
+    margin: 1rem auto;
+    max-width: 500px;
+}
+
+li {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+/* Horizontal rule styling */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #666, transparent);
+    margin: 2rem 0;
+}
+
+/* Blockquote styling */
+blockquote {
+    font-style: italic;
+    margin: 1rem 2rem;
+    padding: 1rem;
+    border-left: 4px solid #666;
+    background: rgba(255, 255, 255, 0.3);
+    color: #555;
+}
+
+/* Preformatted text styling */
+pre {
+    background: #2a2a2a;
+    color: #f0f0f0;
+    padding: 1rem;
+    border-radius: 5px;
+    overflow-x: auto;
+    text-align: left;
+    font-family: 'Courier New', monospace;
+}
+
+/* Inline element styling */
+strong {
+    color: #333;
+    font-weight: bold;
+}
+
+em {
+    color: #555;
+    font-style: italic;
+}
+
+code {
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #d14;
+}
+
+mark {
+    background: yellow;
+    padding: 2px 4px;
+}
+
+small {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+u {
+    text-decoration: underline;
+}
+
+del {
+    text-decoration: line-through;
+    color: #999;
+}
+
+ins {
+    text-decoration: underline;
+    color: #090;
+}
+
+/* Link styling */
+a {
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0099ff;
+    text-decoration: underline;
+}
+
+/* Navigation styling */
+nav {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* Footer styling */
+footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 2px solid #666;
+}
+
+/* Input field styling */
+input[type="text"] {
+    padding: 8px 12px;
+    border: 2px solid #666;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin: 0.5rem;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #0066cc;
+    box-shadow: 0 0 5px rgba(0, 102, 204, 0.3);
+}
+
+/* Image placeholder styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin: 1rem 0;
+}

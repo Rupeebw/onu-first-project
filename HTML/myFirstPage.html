@@ -1,0 +1,132 @@
+<!DOCTYPE html> <!-- DOCTYPE declaration: Not a tag but a declaration that tells the browser this is HTML5 -->
+<html lang="en"> <!-- CONTAINER TAG: Root element that wraps all content. The lang attribute specifies the language -->
+<head> <!-- CONTAINER TAG: Contains metadata about the document that isn't displayed on the page -->
+    <!-- EMPTY/SELF-CLOSING TAG: Meta tags don't have closing tags and provide metadata -->
+    <meta charset="UTF-8"> <!-- Specifies character encoding for proper text display -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on mobile devices -->
+
+    <!-- CONTAINER TAG: Title element defines the browser tab title -->
+    <title>My First Page - Onu World</title>
+
+    <!-- EMPTY/SELF-CLOSING TAG: Link tag connects external resources (CSS file in this case) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Additional EMPTY TAGS examples -->
+    <meta name="description" content="A demonstration of HTML tag types"> <!-- SEO description -->
+    <meta name="author" content="Your Name"> <!-- Author information -->
+    <base href="/HTML/"> <!-- Sets base URL for relative links (EMPTY TAG) -->
+</head>
+<body> <!-- CONTAINER TAG: Contains all visible content of the webpage -->
+
+    <!-- BLOCK TAG: Div is a generic block-level container -->
+    <div class="container">
+        <!-- BLOCK TAG: H1 is a heading tag (block-level element) -->
+        <h1>Hello World!</h1>
+
+        <!-- BLOCK TAG: Paragraph tag for text content -->
+        <p>Welcome to my first webpage</p>
+
+        <!-- Adding more examples of different tag types -->
+
+        <!-- BLOCK TAGS Section -->
+        <section> <!-- BLOCK TAG: Semantic section container -->
+            <h2>Examples of Different HTML Tag Types</h2> <!-- BLOCK TAG: Secondary heading -->
+
+            <!-- BLOCK TAG: Article for self-contained content -->
+            <article>
+                <h3>1. Container Tags</h3> <!-- BLOCK TAG: Tertiary heading -->
+                <p>Container tags have both opening and closing tags. Examples include:</p>
+                <!-- BLOCK TAG: Unordered list -->
+                <ul>
+                    <li>div, span, section, article</li> <!-- BLOCK TAG: List item -->
+                    <li>header, footer, main, nav</li>
+                    <li>p, h1-h6, ul, ol, li</li>
+                </ul>
+            </article>
+
+            <!-- BLOCK TAG: Horizontal rule (also an EMPTY TAG - no closing tag needed) -->
+            <hr>
+
+            <article>
+                <h3>2. Empty/Self-Closing Tags</h3>
+                <p>These tags don't have closing tags:</p>
+                <!-- EMPTY TAGS examples -->
+                <img src="placeholder.jpg" alt="Example image" width="200"> <!-- EMPTY TAG: Image -->
+                <br> <!-- EMPTY TAG: Line break -->
+                <input type="text" placeholder="Example input field"> <!-- EMPTY TAG: Input field -->
+                <br><br>
+            </article>
+
+            <hr> <!-- EMPTY TAG: Another horizontal rule -->
+
+            <article>
+                <h3>3. Block Tags</h3>
+                <p>Block tags take up the full width available:</p>
+                <!-- BLOCK TAG: Blockquote for quotations -->
+                <blockquote>
+                    "Block elements always start on a new line and take up the full width available."
+                </blockquote>
+                <!-- BLOCK TAG: Preformatted text -->
+                <pre>
+    This is preformatted text.
+    It preserves    spaces and
+    line breaks.
+                </pre>
+            </article>
+
+            <hr>
+
+            <article>
+                <h3>4. Inline/Text Tags</h3>
+                <p>
+                    <!-- INLINE/TEXT TAGS: These don't start new lines -->
+                    Inline tags like <strong>strong (bold)</strong>, <!-- INLINE TAG: Strong emphasis -->
+                    <em>em (italic)</em>, <!-- INLINE TAG: Emphasis -->
+                    <span style="color: blue;">span (generic inline)</span>, <!-- INLINE TAG: Generic inline container -->
+                    <a href="#">anchor (link)</a>, <!-- INLINE TAG: Hyperlink -->
+                    <code>code</code>, <!-- INLINE TAG: Inline code -->
+                    <mark>mark (highlighted)</mark>, <!-- INLINE TAG: Highlighted text -->
+                    <small>small text</small>, <!-- INLINE TAG: Smaller text -->
+                    and <abbr title="HyperText Markup Language">HTML</abbr> <!-- INLINE TAG: Abbreviation -->
+                    don't create new lines.
+                </p>
+
+                <p>
+                    <!-- More INLINE examples -->
+                    You can <u>underline</u>, <!-- INLINE TAG: Underline -->
+                    use <sup>superscript</sup> <!-- INLINE TAG: Superscript -->
+                    or <sub>subscript</sub>, <!-- INLINE TAG: Subscript -->
+                    and even add <del>deleted</del> <!-- INLINE TAG: Deleted text -->
+                    or <ins>inserted</ins> text. <!-- INLINE TAG: Inserted text -->
+                </p>
+            </article>
+        </section>
+
+        <!-- BLOCK TAG: Navigation example -->
+        <nav> <!-- BLOCK/CONTAINER TAG: Navigation container -->
+            <h3>Navigation Example</h3>
+            <!-- INLINE TAGS: Anchor tags for navigation -->
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- BLOCK TAG: Footer -->
+        <footer> <!-- BLOCK/CONTAINER TAG: Footer section -->
+            <p>
+                <!-- Using INLINE tags with EMPTY tags -->
+                <small>&copy; 2024 My First Webpage</small>
+                <br> <!-- EMPTY TAG: Line break -->
+                <!-- INLINE TAG: Time element -->
+                <time datetime="2024-01-01">January 1, 2024</time>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Optional: Script tags (CONTAINER TAGS) usually go at the end of body -->
+    <script> <!-- CONTAINER TAG: For JavaScript code -->
+        // JavaScript code would go here
+        console.log("Page loaded!");
+    </script>
+</body>
+</html> <!-- Closing tag for the html root element -->
